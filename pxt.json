@@ -1,0 +1,21 @@
+{
+  "name": "HTX_controller",
+  "version": "0.2.0",
+  "description": "Tilt controller with radio safety and HTX_bil receiver",
+  "dependencies": {
+    "core": "*",
+    "radio": "*",
+    "HTX_Bil": "github:Oldmanne13/HTX_bil#main"
+  },
+  "files": [
+    "main.ts",
+    "README.md"
+  ],
+  "testFiles": [
+    "test.ts"
+  ],
+  "preferredEditor": "tsprj",
+  "supportedTargets": [
+    "microbit"
+  ]
+}
